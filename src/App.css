@@ -1,0 +1,305 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #e6cfc7;
+  padding: 10px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+.hero h1 {
+  font-family: serif;
+  font-size: 40px;
+}
+.slider {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 450px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 50px;
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+.dots {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 5px;
+  background: white;
+  opacity: 0.5;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  opacity: 1;
+}
+
+.socials {
+  position: fixed;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  z-index: 1000;
+}
+
+.socials a {
+  font-size: 22px;
+  color: black;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  transform: scale(1.2);
+}
+
+.socials {
+  left: -40px;
+}
+
+.socials:hover {
+  left: 10px;
+}
+.about {
+  max-width: 700px;
+  margin: 40px auto;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.about h1 {
+  margin-bottom: 20px;
+}
+.about-img {
+  width: 150px;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+.contact {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .about,
+  .contact,
+  .home {
+    margin-left: 60px;
+  }
+}
+
+.post {
+  padding: 40px 20px;
+  background: #fafafa;
+}
+
+.post-title {
+  font-size: 36px;
+  font-family: Playfair Display;
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 1.9;
+  box-shadow: subtle;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  margin: 20px 0;
+}
+
+.post-content {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.post-content {
+  font-size: 18px;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+.post-container {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.post-content p {
+  margin-bottom: 15px;
+}
+.post-image {
+  border-radius: 6px;
+}
+
+.post-title {
+  margin-bottom: 30px;
+}
+
+.post-title {
+  font-size: 26px;
+}
+
+.post-content {
+  font-size: 16px;
+}
+
+.post {
+  background: #f7f7f7;
+  padding: 60px 20px;
+}
+
+.post-container {
+  max-width: 750px;
+  margin: 0 auto;
+  background: white;
+  padding: 50px 40px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}
+
+.post-title {
+  font-size: 38px;
+  font-family: "Playfair Display", serif; /* 🔥 blog-style font */
+  text-align: center;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 30px 0;
+
+  transition: transform 0.4s ease;
+}
+
+.post-image:hover {
+  transform: scale(1.02);
+}
+
+.post-content {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #444;
+  text-align: left;
+}
+
+.post-content::first-letter {
+  font-size: 40px;
+  font-weight: bold;
+  float: left;
+  margin-right: 8px;
+  line-height: 1;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 25px;
+  font-size: 14px;
+  color: #777;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.back-link:hover {
+  color: black;
+}
+
+.post-container::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #ddd;
+  margin: 40px auto 0;
+}
+
+@media (max-width: 768px) {
+  .post-container {
+    padding: 25px 20px;
+  }
+
+  .post-title {
+    font-size: 26px;
+  }
+
+  .post-content {
+    font-size: 16px;
+  }
+}
+
+.navbar {
+  background: #e8cfc7;
+}
+
+.navbar a:hover {
+  background: #fff;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navbar a {
+  letter-spacing: 0.5px;
+}
