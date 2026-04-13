@@ -1,4 +1,4 @@
-import { Route } from "wouter";
+import { Route, Router } from "wouter";
 import Navbar from "./Components/Navbar";
 import Hero from "./Components/Hero";
 import Socials from "./Components/Socials";
@@ -12,7 +12,7 @@ import Post from "./Components/Post";
 
 function App() {
   return (
-    <>
+    <Router base="/travel-blog">
       <Navbar />
       <Socials />
       <Hero />
@@ -21,7 +21,7 @@ function App() {
       <Route path="/contact" component={Contact} />
       <Route path="/travels" component={Travels} />
       <Route path="/post/:id" component={Post} />
-    </>
+    </Router>
   );
 }
 
